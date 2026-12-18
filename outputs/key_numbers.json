@@ -1,0 +1,95 @@
+{
+  "source": "USDA ERS Commodity Costs and Returns, Recent Costs and Returns",
+  "coverage": {
+    "corn_years": [
+      1996,
+      2025
+    ],
+    "soybean_years": [
+      1997,
+      2025
+    ],
+    "regions": [
+      "Eastern Uplands",
+      "Heartland",
+      "Mississippi Portal",
+      "Northern Crescent",
+      "Northern Great Plains",
+      "Prairie Gateway",
+      "Southern Seaboard",
+      "U.S. total"
+    ],
+    "rows": 442
+  },
+  "finding_1_gap_is_normal": {
+    "region_years": 442,
+    "in_gap": 260,
+    "share_pct": 58.8,
+    "by_crop": {
+      "Corn": 67.1,
+      "Soybean": 51.3
+    },
+    "by_region": {
+      "Southern Seaboard": 66.1,
+      "Mississippi Portal": 65.5,
+      "Northern Great Plains": 64.4,
+      "Northern Crescent": 64.4,
+      "Prairie Gateway": 59.3,
+      "Heartland": 52.5,
+      "U.S. total": 52.5,
+      "Eastern Uplands": 49.2
+    }
+  },
+  "finding_2_decision_flips": {
+    "region_years": 203,
+    "flips": 43,
+    "share_pct": 21.2,
+    "by_region": {
+      "Southern Seaboard": 34.5,
+      "U.S. total": 31.0,
+      "Heartland": 20.7,
+      "Northern Great Plains": 17.2,
+      "Northern Crescent": 17.2,
+      "Eastern Uplands": 13.8,
+      "Prairie Gateway": 13.8
+    },
+    "direction": {
+      "Corn -> Soybean": 43
+    }
+  },
+  "finding_3_mechanism": {
+    "years": "2021-2025",
+    "region": "U.S. total",
+    "corn_revenue_advantage": 284.0,
+    "corn_extra_operating_cost": 204.0,
+    "corn_gross_margin_advantage": 80.0,
+    "corn_extra_overhead": 40.0,
+    "corn_advantage_after_overhead": 40.0,
+    "overhead_components": {
+      "capital_recovery": 11.0,
+      "opportunity_cost_of_land": 9.0,
+      "opportunity_cost_of_unpaid_labour": 12.0
+    }
+  },
+  "worked_example": {
+    "region": "Heartland",
+    "year": 2025,
+    "corn_above_operating": 364.53,
+    "soy_above_operating": 331.81,
+    "corn_above_total": -124.19,
+    "soy_above_total": -115.92,
+    "winner_on_operating": "Corn",
+    "winner_on_total": "Soybean",
+    "flips": true,
+    "corn_lead_on_gross_margin": 32.72,
+    "corn_extra_overhead": 40.99,
+    "threshold_corn_must_beat": 40.99
+  },
+  "overhead_as_share_of_total_cost": {
+    "mean_pct": 55.0,
+    "by_crop": {
+      "Corn": 48.9,
+      "Soybean": 60.4
+    }
+  }
+}
